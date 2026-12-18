@@ -1,0 +1,4 @@
+numpy>=1.24
+matplotlib>=3.7
+pytest>=7.0
+# tkinter входить до стандартної бібліотеки Python (Linux: sudo apt install python3-tk)
